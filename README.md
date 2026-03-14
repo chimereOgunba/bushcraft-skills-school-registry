@@ -1,0 +1,1 @@
+# bushcraft-skills-school-registry
